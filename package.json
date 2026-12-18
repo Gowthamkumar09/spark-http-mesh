@@ -1,0 +1,17 @@
+{
+  "name": "spark-http-mesh",
+  "version": "0.1.0",
+  "description": "HTTP Trace Replay CLI built with Node.js, CLI, ANSI UI for rapid experimentation.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/core.test.js"
+  },
+  "keywords": [
+    "devtools",
+    "node.js",
+    "cli",
+    "ansi ui"
+  ],
+  "license": "MIT"
+}
