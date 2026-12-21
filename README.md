@@ -1,3 +1,5 @@
+> 🧪 **Experiment** — HTTP replay CLI stub.
+
 # spark-http-mesh
 
 > HTTP Trace Replay CLI built with Node.js, CLI, ANSI UI for rapid experimentation.
